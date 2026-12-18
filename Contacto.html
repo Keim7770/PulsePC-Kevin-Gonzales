@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactos - PulsePC</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <script src="js/bootstrap.js"></script>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="shortcut icon" href="imagenes/icon/icono pagina.png" type="image/x-icon">
+</head>
+<body>
+<!--MENU NAVEGACION-->
+    <header class="fixed-top">
+        <nav class="navbar navbar-expand-lg navbar-dark bgcolor shadow">
+        <!--Logo-->
+            <div class="container-fluid">
+                <a class="navbar-brand fw-bold fst-italic fs-4" href="Index.html"><img src="imagenes/icon/icono pagina.png" alt="logopagina" width="30" height="24"> PulsePC</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+                </button>
+        <!--menu horizontal-->
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0 fs-5">
+                <li class="nav-item">
+                <a class="nav-link" href="Index.html">Inicio</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="Procesos.html">Procesos</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" aria-current="page" href="Productos.html">Productos</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="Contacto.html">Contacto</a>
+            </li>
+            </ul>
+            <button type="button" class="btn btn-danger secondarybackground me-4">Solicitar Cotización</button>
+            </div>
+            </div>
+        </nav>
+    </header>
+
+
+<!--CONTACTO-->
+<div class="container-fluid pt-5 px-0">
+  <div class="card text-bg-dark" style="min-height: 290px; width: 100%">
+    <img src="imagenes/imagene usadas/contacto.jpg" class="card-imag position-absolute top-0 start-0 w-100 h-100 object-fit-cover opacity-25" alt="setup">
+    <div class="card-img-overlay px-5 mt-3 col-xl-8 col-md-10">
+      <h6 class="text-light thirdbackground p-1 rounded-end-pill" style="max-width: 100px">CONTACTO</h6>
+      <h1 class="display-3 fw-bold primarycolor py-2">Solicita tu cotización</h1>
+      <h3 class="text-light fs-4 mb-4 fw-normal">Respondemos en menos de 12 horas hábiles con presupuestos detallados, stock actualizado y fechas estimadas de entrega.</h3>
+    </div>
+  </div>
+</div>
+
+<!--CONTACTOS Y DEMÁS-->
+<div class="container-fluid p-5 my-5">
+  <div class="row">
+  <!--COLUMNA 1-->
+    <div class="col-lg-6 px-5 pb-3">
+  <!--CAJA DE CONTACTO-->
+      <form class="row g-3  bgcolor text-light px-4 rounded-4">
+        <div class="pt-5">
+        <h3 class="fw-bold fs-2">Datos de contacto</h3>
+        </div>  
+        <div class="col-md-6">
+          <label for="inputEmail4" class="form-label">Nombre Completo</label>
+          <div class="form-floating mb-1">
+            <input type="text" class="form-control" id="floatingInput" placeholder="Ej. María Quispe" required>
+            <label for="floatingInput">Ej. Carlos Mendoza</label>
+          </div>
+        </div>
+       <div class="col-md-6">
+          <label for="inputEmail4" class="form-label">Empresa / Canal (opcional)</label>
+            <div class="form-floating mb-1">
+            <input type="text" class="form-control" id="floatingInput" placeholder="Nombredetuempresa">
+            <label for="floatingInput">Nombre de tu empresa o canal</label>
+          </div>
+        </div>
+       <div class="col-md-6">
+          <label for="inputEmail4" class="form-label">Correo Electrónico</label>
+          <div class="form-floating mb-1">
+            <input type="email" class="form-control" id="floatingInput" placeholder="nombre@empresa.pe" required>
+            <label for="floatingInput">nombre@empresa.pe</label>
+          </div>
+        </div>
+       <div class="col-md-6">
+          <label for="inputEmail4" class="form-label">Teléfono</label>
+          <div class="form-floating mb-1">
+            <input type="text" class="form-control" id="floatingInput" placeholder="+51 9xxx xxx xxx">
+            <label for="floatingInput">+51 9XX XXX XXX</label>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <label for="inputEmail4" class="form-label">Tipo de servicio</label>
+          <div class="form-floating mb-1">
+            <input type="text" class="form-control" id="floatingInput" placeholder="Streamer/Exportador/Productor">
+            <label for="floatingInput">Armado nuevo / Upgrade / Reparación</label>
+          </div>
+        </div>
+       <div class="col-md-6">
+          <label for="inputEmail4" class="form-label">Presupuesto estimado</label>
+          <div class="form-floating mb-1">
+            <input type="text" class="form-control" id="floatingInput" placeholder="+51 9xxx xxx xxx">
+            <label for="floatingInput">Ej. S/ 4,500</label>
+          </div>
+        </div>
+        <div class="mb-3">
+         <label for="exampleFormControlTextarea1" class="form-label">Mensaje</label>
+          <div class="form-floating">
+            <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea2" style="height: 100px"></textarea>
+            <label for="floatingTextarea2">Cuentanos cuál es el tipo de equipo que buscas y para qué lo necesitas</label>
+          </div>
+        </div>
+        <div class="col-12 pb-5">
+          <button type="submit" class="btn btn-danger secondarybackground">Enviar Solicitud</button>
+        </div>
+      </form>
+    </div>
+<!--COLUMNA 2-->
+  <div class="col-lg-6 px-5">
+    <!--VISITANOS-->
+    <div class="card p-4 bg-dark text-light rounded-4 my-2">
+      <div class="card-body" style="line-height: 2.4rem;">
+        <h5 class="card-title fw-bold fs-3 mb-4">Visitanos en Lima</h5>
+        <h6 class="card-subtitle mb-2 opacity-50">Av. de la Computación 102, San Borja, Lima — Perú</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="card-link text-decoration-none secondaryvcolor">+51 1 000 0000</a></li>
+          <li><a href="#" class="card-link text-decoration-none secondaryvcolor">cotizaciones@gamerlab.pe</a></li>
+        </ul>
+        <h6 class="card-subtitle mb-2 opacity-50">Lun-Vie 7:00-17:00   -    Sab 8:00-15:00</h6>
+      </div>
+    </div>
+    <!--MAPA-->
+    <div class="card my-3 rounded-4 bg-dark overflow-hidden">
+      <div class="card-img-top ratio ratio-16x9 mapa-card">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.040895520393!2d-77.00326668893936!3d-12.109352943020538!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c77c2db81f61%3A0x8323132409fc8abf!2spc%20Factory%20Real%20Plaza%20Primavera!5e0!3m2!1ses!2spe!4v1797550082034!5m2!1ses!2spe" width="500" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+      <div class="card-body m-2 mx-4">
+        <h4 class="card-title primarycolor">PulsePC</h4>
+        <p class="card-text secondaryvcolor">Av. de la Computación 102, San Borja, Lima — Perú</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+</div>
+
+
+
+<!--TABLA DE PRECIOS-->
+<div class="container-fluid thirdbackground p-4">
+  <div class="row text-center m-4 align-items-center"">
+    <div class="col-md-9 mb-1 text-start">
+       <h2 class="display-6  fw-bold">Tabla de Precios</h2>
+      <p class=" opacity-75">Te mostramos los precios aproximados que pueden tener los equipos que pidas, pueden variar dependiendo de lo que usted quiera modificar de ellos.</p>
+    </div>
+    <div class=" px-5 pt-4">
+    <table class="table table-light table-hover table-bordered">
+      <thead>
+        <tr class="bgcolor table-dark align-middle fs-4">
+          <th>Rango</th>
+          <th>Precio Referencial</th>
+          <th>Detalle de Inversión</th>
+        </tr>
+      </thead>
+      <tbody class="align-middle text-start fs-5">
+        <tr>
+          <td class="fw-bold">Setup Esports · Starter (1080p)</td>
+          <td>S/ 2,600 – S/ 3,200</td>
+          <td>Ideal para competitivos a 120–180+ FPS; incluye 16 GB RAM, SSD NVMe de 500 GB o 1 TB y fuente certificada.</td>
+        </tr>
+        <tr>
+          <td class="fw-bold">Setup Gaming · Pro (1440p)</td>
+          <td>S/ 4,500 – S/ 6,200</td>
+          <td>6,200	Pensado para 1440p en calidad alta; incluye 32 GB RAM, SSD NVMe de 1 TB y refrigeración optimizada con 24 h de stress test.</td>
+        </tr>
+        <tr>
+          <td class="fw-bold">Setup Ultra · Creator (4K y Streaming)</td>
+          <td>S/ 7,800 – S/ 11,500+</td>
+          <td>Enfocado en 4K, transmisión simultánea y edición; incluye 32–64 GB RAM, SSD NVMe de 2 TB y garantía de 12 meses.</td>
+        </tr>
+        <tr>
+          <td class="fw-bold">Estación Studio · Work (CAD y 3D)</td>
+          <td>S/ 9,500 – S/ 15,000+</td>
+          <td>Prioriza núcleos de CPU, 64–128 GB RAM y almacenamiento NVMe múltiple para renderizado y modelado pesado.</td>
+        </tr>
+        <tr>
+          <td class="fw-bold">Mantenimiento, Upgrade y Reparación</td>
+          <td>S/ 120 – S/ 450</td>
+          <td>Diagnóstico técnico, limpieza profunda, pasta térmica premium, ajuste de BIOS o mano de obra de ensamble en 24–48 h.</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+  </div>
+</div>
+
+<!--FOOTER-->
+<footer>
+<div class="container-fluid bgcolor text-light p-5">
+  <div class="row">
+    <div class="col-md-3">
+      <h5 class="fw-bold">CAFÉ ANDINO</h5>
+      <p class="opacity-50">Expertos en armado de PCs gamer, workstations y hardware de alto rendimiento.</p>
+    </div>
+    <div class="col-md-3">
+      <h6 class="fw-bold">Navegación</h6>
+       <ul class="list-unstyled opacity-50">
+        <li><a href="Index.html" class="nav-link">Inicio</a></li>
+        <li><a href="Procesos.html" class="nav-link">Procesos</a></li>
+        <li><a href="Productos.html" class="nav-link">Productos</a></li>
+        <li><a href="Contacto.html" class="nav-link">Contacto</a></li>
+      </ul>
+    </div>
+   <div class="col-md-3">
+      <h6 class="fw-bold">Contacto</h6>
+      <ul class="list-unstyled opacity-50">
+        <li><a href="#" class="nav-link">Av. de la Computación 102, San Borja, Lima</a></li>
+        <li><a href="#" class="nav-link">+51 1 000 0000</a></li>
+        <li><a href="#" class="nav-link">cotizaciones@gamerlab.pe</a></li>
+      </ul>
+    </div>
+    <div class="col-md-3">
+      <h6 class="fw-bold">Horario de atención</h6>
+      <ul class="list-unstyled opacity-50">
+        <li>Lun-Vie 7:00-17:00</li>
+        <li>Sab 8:00-15:00</li>
+      </ul>
+    </div>
+  </div>
+  <div class="row">
+      <hr class="my-5">
+      <p class="mt-2 opacity-25">© 2026 PulsePC - Todos los derechos reservados.</p>
+    </div>
+</div>
+</footer>
+
+</body>
+</html>
